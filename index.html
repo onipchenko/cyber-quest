@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyber Interface</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="cyber-panel stats">
+        <h2>// STATUS_CHECK</h2>
+        <div class="stats-content">
+          <div class="avatar-placeholder"></div>
+
+          <div class="stat-row">
+            <span class="stat-label">OPERATOR:</span>
+            <span class="stat-value" id="name">C-Y-D-A-K</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">CLASS:</span>
+            <span class="stat-value">NETRUNNER</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">LEVEL:</span>
+            <span class="stat-value level-value" id="lvl">1</span>
+          </div>
+
+          <div class="xp-container">
+            <div class="xp-header">
+              <span>XP PROGRESS</span>
+              <span id="procents">0%</span>
+            </div>
+              <div class="xp-bar-bg">
+                <div class="xp-bar-fill" id="xp-fill"></div>
+              </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cyber-panel quest-log">
+        <h2>// ACTIVE_CONTRACTS</h2>
+        <div class="contracts-list" id="contracts-container">
+        </div>
+
+        <button class="btn-contract" id="add-contract-btn">+ Принять новый контракт</button>
+      </div>
+    </div>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>
